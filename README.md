@@ -104,7 +104,7 @@ Simulaciones laborales con equipos multidisciplinarios y presentación de result
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/Simpson-13-Dashboard-Excel"><img src="https://dodysalim.github.io/assets/project-covers/simpson.webp" alt="Simpson 1/3"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/Simpson-13-Dashboard-Excel">Simpson 1/3</a></b><br>Integración numérica con Excel y VBA.<br><sub><code>Excel · VBA</code></sub></td>
-<td width="33%" valign="top"><b><a href="https://github.com/dodysalim/campus-de-estudio">Campus de Estudio</a></b><br>Plataforma educativa de 48 cursos interactivos.<br><sub><code>Python · JavaScript · HTML · CI/CD</code></sub><br><sub><a href="https://dodysalim.github.io/campus-de-estudio/">Campus virtual</a> · <a href="https://sonarcloud.io/project/overview?id=dodysalim_campus-de-estudio">SonarCloud</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/campus-de-estudio"><img src="https://dodysalim.github.io/assets/project-covers/campus.svg" alt="Campus Virtual"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/campus-de-estudio">Campus de Estudio</a></b><br>Plataforma educativa de 48 cursos interactivos.<br><sub><code>Python · JavaScript · HTML · CI/CD</code></sub><br><sub><a href="https://dodysalim.github.io/campus-de-estudio/">Campus virtual</a> · <a href="https://sonarcloud.io/project/overview?id=dodysalim_campus-de-estudio">SonarCloud</a></sub></td>
 <td width="33%"></td>
 </tr>
 </table>
