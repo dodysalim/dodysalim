@@ -118,8 +118,8 @@ Work simulations with multidisciplinary teams and Demo Day presentations.
 ## 📊 Activity
 
 <p align="center">
-<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/stats-en.svg" alt="GitHub statistics">
-<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/languages-en.svg" alt="Most used languages">
+<img height="165" src="./assets/stats-en.svg" alt="GitHub statistics">
+<img height="165" src="./assets/languages-en.svg" alt="Most used languages">
 </p>
 
 <p align="center"><a href="mailto:dodydurema67@gmail.com"><b>✉️ dodydurema67@gmail.com</b></a></p>
