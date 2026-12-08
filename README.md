@@ -11,7 +11,7 @@
 <a href="https://dodysalim.github.io/assets/Dody_Duenas_CV.pdf"><img src="https://img.shields.io/badge/Descargar_CV-8F7BFF?style=for-the-badge&logoColor=white&logo=readdotcv" alt="CV"></a>
 </p>
 
-<p align="center"><a href="#-english">🇺🇸 English version</a></p>
+<p align="center"><b>🇪🇸 Español</b> · <a href="README.en.md">🇺🇸 English version</a> · <a href="#-english">English summary</a></p>
 
 ---
 
@@ -98,7 +98,7 @@ Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/dodysalim/refrigerant-gas-dashboard"><img src="https://dodysalim.github.io/assets/project-covers/kriometrics.webp" alt="KrioMetrics"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/refrigerant-gas-dashboard">KrioMetrics</a></b><br>ETL y SQLite de 55 refrigerantes · 54 pruebas.<br><sub><code>Python · SQLite · Streamlit</code></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/refrigerant-gas-dashboard"><img src="https://dodysalim.github.io/assets/project-covers/kriometrics.webp" alt="KrioMetrics"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/refrigerant-gas-dashboard">KrioMetrics</a></b><br>ETL y SQLite de 55 refrigerantes · 59 pruebas.<br><sub><code>Python · SQLite · HTML · JavaScript · Streamlit</code></sub><br><sub><a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=es">❄️ Dashboard ES</a> · <a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=en">Dashboard EN</a></sub></td>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/dodysalim.github.io/tree/main/projects/bank-transactions-powerbi"><img src="https://dodysalim.github.io/assets/project-covers/bank.webp" alt="Bank Transactions"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/dodysalim.github.io/tree/main/projects/bank-transactions-powerbi">Bank Transactions</a></b><br>1.004.480 registros por fecha, sector y ubicación.<br><sub><code>Power BI · Power Query · DAX</code></sub></td>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/data-science-analytics-toolkit"><img src="https://dodysalim.github.io/assets/project-covers/toolkit.webp" alt="Analytics Toolkit"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/data-science-analytics-toolkit">Analytics Toolkit</a></b><br>Módulos reutilizables de calidad y visualización.<br><sub><code>Python · SQL · Streamlit</code></sub></td>
 </tr>
@@ -131,5 +131,7 @@ Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
 I turn data into **Power BI dashboards, ETL pipelines and explainable machine learning models** using **Python, SQL and Power BI**. My portfolio includes **13 projects**: 4 team simulations at No Country, 5 Henry capstones and personal projects, with **150+ automated tests** and **1M+ records analyzed**.
 
 👉 Explore the [bilingual portfolio](https://dodysalim.github.io/) for case studies, repositories and a live analytics demo.
+
+**KrioMetrics:** [Open dashboard in English](https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=en) · [Español](https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=es) · [Source code](https://github.com/dodysalim/refrigerant-gas-dashboard).
 
 <p align="center"><a href="mailto:dodydurema67@gmail.com"><b>✉️ dodydurema67@gmail.com</b></a></p>

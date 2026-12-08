@@ -30,7 +30,7 @@ I turn data into business-ready metrics, dashboards, ETL pipelines and explainab
 
 | Project | Focus |
 | --- | --- |
-| [KrioMetrics](https://github.com/dodysalim/refrigerant-gas-dashboard) | Refrigerant data analytics |
+| [KrioMetrics](https://github.com/dodysalim/refrigerant-gas-dashboard) | Refrigerant data analytics · [HTML dashboard EN](https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=en) · [ES](https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=es) |
 | [Bank Transactions](https://github.com/dodysalim/dodysalim.github.io/tree/main/projects/bank-transactions-powerbi) | Banking BI |
 | [Analytics Toolkit](https://github.com/dodysalim/data-science-analytics-toolkit) | Reusable analytics modules |
 | [Simpson 1/3](https://github.com/dodysalim/Simpson-13-Dashboard-Excel) | Numerical integration in Excel/VBA |
