@@ -118,8 +118,8 @@ Simulaciones laborales con equipos multidisciplinarios y presentación de result
 ## 📊 Actividad
 
 <p align="center">
-<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/stats-es.svg" alt="Estadísticas de GitHub">
-<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/languages-es.svg" alt="Lenguajes más usados">
+<img height="165" src="./assets/stats-es.svg" alt="Estadísticas de GitHub">
+<img height="165" src="./assets/languages-es.svg" alt="Lenguajes más usados">
 </p>
 
 ---
