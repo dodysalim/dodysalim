@@ -17,7 +17,7 @@
 
 ## 👋 Sobre mí
 
-Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Guayaquil, Ecuador**. Transformo datos en **indicadores, dashboards y modelos** que se pueden explicar a negocio.
+Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Guayaquil, Ecuador**. Transformo datos en **indicadores, dashboards y modelos** que se pueden explicar a las áreas de negocio.
 
 <table>
 <tr>
@@ -33,7 +33,7 @@ Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Gua
 <td width="50%" valign="top">
 
 **📌 En números**
-- **13** proyectos publicados
+- **14** proyectos publicados
 - **4** simulaciones laborales en equipo (No Country)
 - **5** proyectos integradores (Henry)
 - **150+** pruebas automatizadas · **1M+** registros analizados
@@ -64,7 +64,7 @@ Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Gua
 
 ## 🏆 Proyectos en equipo · No Country
 
-Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
+Simulaciones laborales con equipos multidisciplinarios y presentación de resultados en un Demo Day.
 
 <table>
 <tr>
@@ -89,7 +89,7 @@ Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight"><img src="https://dodysalim.github.io/assets/project-covers/cliente360.webp" alt="Cliente360"></a><br><sub><b>HENRY · INTEGRADOR</b></sub><br><b><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight">Cliente360</a></b><br>Segmentación y reporte ejecutivo de clientes.<br><sub><code>pandas · scikit-learn</code></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/dodysalim/Proyecto_Integrador_M5"><img src="https://dodysalim.github.io/assets/project-covers/credit.webp" alt="Riesgo crediticio"></a><br><sub><b>HENRY · M5</b></sub><br><b><a href="https://github.com/dodysalim/Proyecto_Integrador_M5">Riesgo crediticio</a></b><br>Características, modelos y evaluación de riesgo.<br><sub><code>Python · ML · MLOps</code></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/Proyecto_Integrador_M5"><img src="https://dodysalim.github.io/assets/project-covers/credit.webp" alt="Riesgo crediticio"></a><br><sub><b>HENRY · M5</b></sub><br><b><a href="https://github.com/dodysalim/Proyecto_Integrador_M5">Riesgo crediticio</a></b><br>Ingeniería de variables, modelos y evaluación de riesgo.<br><sub><code>Python · ML · MLOps</code></sub></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -98,13 +98,13 @@ Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/dodysalim/refrigerant-gas-dashboard"><img src="https://dodysalim.github.io/assets/project-covers/kriometrics.webp" alt="KrioMetrics"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/refrigerant-gas-dashboard">KrioMetrics</a></b><br>ETL y SQLite de 55 refrigerantes · 59 pruebas.<br><sub><code>Python · SQLite · HTML · JavaScript · Streamlit</code></sub><br><sub><a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=es">❄️ Dashboard ES</a> · <a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=en">Dashboard EN</a></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/refrigerant-gas-dashboard"><img src="https://dodysalim.github.io/assets/project-covers/kriometrics.webp" alt="KrioMetrics"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/refrigerant-gas-dashboard">KrioMetrics</a></b><br>ETL y base SQLite de 55 refrigerantes · 59 pruebas.<br><sub><code>Python · SQLite · HTML · JavaScript · Streamlit</code></sub><br><sub><a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=es">❄️ Dashboard ES</a> · <a href="https://dodysalim.github.io/refrigerant-gas-dashboard/web/?ui=en">Dashboard EN</a></sub></td>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/dodysalim.github.io/tree/main/projects/bank-transactions-powerbi"><img src="https://dodysalim.github.io/assets/project-covers/bank.webp" alt="Bank Transactions"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/dodysalim.github.io/tree/main/projects/bank-transactions-powerbi">Bank Transactions</a></b><br>1.004.480 registros por fecha, sector y ubicación.<br><sub><code>Power BI · Power Query · DAX</code></sub></td>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/data-science-analytics-toolkit"><img src="https://dodysalim.github.io/assets/project-covers/toolkit.webp" alt="Analytics Toolkit"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/data-science-analytics-toolkit">Analytics Toolkit</a></b><br>Módulos reutilizables de calidad y visualización.<br><sub><code>Python · SQL · Streamlit</code></sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/Simpson-13-Dashboard-Excel"><img src="https://dodysalim.github.io/assets/project-covers/simpson.webp" alt="Simpson 1/3"></a><br><sub><b>PERSONAL</b></sub><br><b><a href="https://github.com/dodysalim/Simpson-13-Dashboard-Excel">Simpson 1/3</a></b><br>Integración numérica con Excel y VBA.<br><sub><code>Excel · VBA</code></sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><b><a href="https://github.com/dodysalim/campus-de-estudio">Campus de Estudio</a></b><br>Plataforma educativa de 48 cursos interactivos.<br><sub><code>Python · JavaScript · HTML · CI/CD</code></sub><br><sub><a href="https://dodysalim.github.io/campus-de-estudio/">Campus virtual</a> · <a href="https://sonarcloud.io/project/overview?id=dodysalim_campus-de-estudio">SonarCloud</a></sub></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -128,7 +128,7 @@ Simulaciones laborales con equipos multidisciplinarios y entrega a demo day.
 
 **Junior Data Analyst / Data Scientist · Guayaquil, Ecuador · Open to remote (LATAM)**
 
-I turn data into **Power BI dashboards, ETL pipelines and explainable machine learning models** using **Python, SQL and Power BI**. My portfolio includes **13 projects**: 4 team simulations at No Country, 5 Henry capstones and personal projects, with **150+ automated tests** and **1M+ records analyzed**.
+I turn data into **Power BI dashboards, ETL pipelines and explainable machine learning models** using **Python, SQL and Power BI**. My portfolio includes **14 projects**: 4 team simulations at No Country, 5 Henry capstones and personal projects, with **150+ automated tests** and **1M+ records analyzed**.
 
 👉 Explore the [bilingual portfolio](https://dodysalim.github.io/) for case studies, repositories and a live analytics demo.
 
