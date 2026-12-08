@@ -118,8 +118,8 @@ Simulaciones laborales con equipos multidisciplinarios y presentación de result
 ## 📊 Actividad
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dodysalim&show_icons=true&hide_border=true&theme=tokyonight&title_color=75e6ce&icon_color=75e6ce" alt="Estadísticas de GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dodysalim&layout=compact&hide_border=true&theme=tokyonight&title_color=75e6ce" alt="Lenguajes más usados">
+<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/stats-es.svg" alt="Estadísticas de GitHub">
+<img height="165" src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/languages-es.svg" alt="Lenguajes más usados">
 </p>
 
 ---
