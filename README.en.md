@@ -44,6 +44,19 @@ I am **Dody Dueñas Remache**, a junior data analyst and data scientist based in
 
 > 💼 **Seeking my first role** as a junior Data Analyst / BI Analyst / Data Scientist · on-site in Guayaquil or remote in LATAM.
 
+## ⭐ Featured case studies
+
+| Project | What I did | Documented result | Stack |
+|---|---|---|---|
+| [Churn Intelligence](https://github.com/dodysalim/-E-commerce-Churn-Model-S03-26-Equipo-40-Data-Science) · No Country | Data Analyst: RFM segmentation, portfolio analysis and retention scenarios | AUC-ROC 0.912 (team) · USD 3.1M portfolio · 25 tests | XGBoost · SHAP · Streamlit · Supabase |
+| [ConversaAI](https://github.com/dodysalim/ConversaAI-NLP-Support-Analytics) · No Country | Data Scientist: sentiment and intent NLP in ES/PT and a local CPU-only version | ≈92% sentiment accuracy (team) · 9 intents · 12 tests | Python · Hugging Face · XLM-R |
+| [Credit risk](https://github.com/dodysalim/Proyecto_Integrador_M5) · Henry M5 | Fixed a data leak, built an API and data drift monitoring | FastAPI + Docker · KS, PSI, Chi² · 26 tests | Python · scikit-learn · Power BI |
+| [Cliente360](https://github.com/dodysalim/Cliente360-Predictive-Insight) · Henry | K-Means segmentation of 30,000 customers and an executive report | 38% of customers hold ≈76% of value · 7 tests | pandas · scikit-learn · Power BI |
+| [FinanceGuard](https://github.com/dodysalim/churn-prediction-financeguard) · Henry M4 | Bank churn model comparison and a cost-based threshold | AUC 0.78–0.87 · estimated benefit USD 58.4K–111.7K | scikit-learn · Boosting · Power BI |
+| [KrioMetrics](https://github.com/dodysalim/refrigerant-gas-dashboard) · Personal | ETL and dimensional model for 55 refrigerants | 59 tests · web, Streamlit and Power BI dashboards | Python · SQLite · Streamlit |
+
+<sub>Team project metrics are as each team documented them. ROI and benefit figures are estimated scenarios.</sub>
+
 ## 🛠️ Stack
 
 <p>

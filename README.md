@@ -44,6 +44,19 @@ Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Gua
 
 > 💼 **Busco mi primer rol** como Data Analyst / BI Analyst / Data Scientist junior · presencial en Guayaquil o remoto LATAM.
 
+## ⭐ Casos destacados
+
+| Proyecto | Qué hice | Resultado documentado | Stack |
+|---|---|---|---|
+| [Churn Intelligence](https://github.com/dodysalim/-E-commerce-Churn-Model-S03-26-Equipo-40-Data-Science) · No Country | Data Analyst: segmentación RFM, análisis de cartera y escenarios de retención | AUC-ROC 0,912 (equipo) · cartera USD 3,1 M · 25 pruebas | XGBoost · SHAP · Streamlit · Supabase |
+| [ConversaAI](https://github.com/dodysalim/ConversaAI-NLP-Support-Analytics) · No Country | Data Scientist: NLP de sentimiento e intención ES/PT y versión local sin GPU | ≈92 % en sentimiento (equipo) · 9 intenciones · 12 pruebas | Python · Hugging Face · XLM-R |
+| [Riesgo crediticio](https://github.com/dodysalim/Proyecto_Integrador_M5) · Henry M5 | Corrección de fuga de datos, API y monitoreo de data drift | FastAPI + Docker · KS, PSI, Chi² · 26 pruebas | Python · scikit-learn · Power BI |
+| [Cliente360](https://github.com/dodysalim/Cliente360-Predictive-Insight) · Henry | Segmentación de 30.000 clientes con K-Means e informe ejecutivo | El 38 % de clientes concentra ≈76 % del valor · 7 pruebas | pandas · scikit-learn · Power BI |
+| [FinanceGuard](https://github.com/dodysalim/churn-prediction-financeguard) · Henry M4 | Comparación de modelos de churn bancario y umbral por costos | AUC 0,78–0,87 · beneficio estimado USD 58,4K–111,7K | scikit-learn · Boosting · Power BI |
+| [KrioMetrics](https://github.com/dodysalim/refrigerant-gas-dashboard) · Personal | ETL y modelo dimensional de 55 refrigerantes | 59 pruebas · dashboards web, Streamlit y Power BI | Python · SQLite · Streamlit |
+
+<sub>En proyectos de equipo, las métricas son las que documentó cada equipo. ROI y beneficios son escenarios estimados.</sub>
+
 ## 🛠️ Stack
 
 <p>
@@ -88,8 +101,8 @@ Simulaciones laborales con equipos multidisciplinarios y presentación de result
 <td width="33%" valign="top"><a href="https://github.com/dodysalim/churn-prediction-financeguard"><img src="https://dodysalim.github.io/assets/project-covers/m4.webp" alt="HealthPredict + FinanceGuard"></a><br><sub><b>HENRY · M4</b></sub><br><b><a href="https://github.com/dodysalim/churn-prediction-financeguard">HealthPredict + FinanceGuard</a></b><br>Clasificación por paciente y churn bancario (10.000 clientes).<br><sub><code>scikit-learn · XGBoost · Power BI</code></sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight"><img src="https://dodysalim.github.io/assets/project-covers/cliente360.webp" alt="Cliente360"></a><br><sub><b>HENRY · INTEGRADOR</b></sub><br><b><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight">Cliente360</a></b><br>Segmentación y reporte ejecutivo de clientes.<br><sub><code>pandas · scikit-learn</code></sub></td>
-<td width="33%" valign="top"><a href="https://github.com/dodysalim/Proyecto_Integrador_M5"><img src="https://dodysalim.github.io/assets/project-covers/credit.webp" alt="Riesgo crediticio"></a><br><sub><b>HENRY · M5</b></sub><br><b><a href="https://github.com/dodysalim/Proyecto_Integrador_M5">Riesgo crediticio</a></b><br>Ingeniería de variables, modelos y evaluación de riesgo.<br><sub><code>Python · ML · MLOps</code></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight"><img src="https://dodysalim.github.io/assets/project-covers/cliente360.webp" alt="Cliente360"></a><br><sub><b>HENRY · INTEGRADOR</b></sub><br><b><a href="https://github.com/dodysalim/Cliente360-Predictive-Insight">Cliente360</a></b><br>30.000 clientes segmentados con K-Means e informe ejecutivo.<br><sub><code>pandas · scikit-learn</code></sub></td>
+<td width="33%" valign="top"><a href="https://github.com/dodysalim/Proyecto_Integrador_M5"><img src="https://dodysalim.github.io/assets/project-covers/credit.webp" alt="Riesgo crediticio"></a><br><sub><b>HENRY · M5</b></sub><br><b><a href="https://github.com/dodysalim/Proyecto_Integrador_M5">Riesgo crediticio</a></b><br>Fuga de datos corregida, API FastAPI/Docker y monitoreo de drift · 26 pruebas.<br><sub><code>Python · FastAPI · Docker · Power BI</code></sub></td>
 <td width="33%"></td>
 </tr>
 </table>
