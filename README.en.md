@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/banner.svg" alt="Dody Dueñas Remache — Data Analyst and Data Scientist" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/banner.svg" alt="Dody Dueñas Remache — Junior Data Scientist" width="100%"></p>
 
 <p align="center">
 <a href="https://dodysalim.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&pause=1000&color=75E6CE&center=true&vCenter=true&width=640&lines=Power+BI+Dashboards+%C2%B7+DAX;Machine+Learning+Models;ETL+Pipelines+with+Python+and+SQL;Spanish+and+Portuguese+NLP" alt="Dashboards · Machine Learning · ETL · NLP"></a>
@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-I am **Dody Dueñas Remache**, a junior data analyst and data scientist based in **Guayaquil, Ecuador**. I turn data into **metrics, dashboards and models** that business teams can understand.
+I am **Dody Dueñas Remache**, a **junior data scientist** based in **Guayaquil, Ecuador**. I turn data into **metrics, dashboards and models** that business teams can understand.
 
 <table>
 <tr>
@@ -42,7 +42,7 @@ I am **Dody Dueñas Remache**, a junior data analyst and data scientist based in
 </tr>
 </table>
 
-> 💼 **Seeking my first role** as a junior Data Analyst / BI Analyst / Data Scientist · on-site in Guayaquil or remote in LATAM.
+> 💼 **Seeking my first role** as a junior Data Scientist (also Data Analyst / BI Analyst) · on-site in Guayaquil or remote in LATAM.
 
 ## ⭐ Featured case studies
 

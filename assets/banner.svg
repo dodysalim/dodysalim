@@ -42,7 +42,7 @@
 <circle cx="76" cy="73" r="5" fill="#75e6ce"><animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
 <text x="90" y="78" font-size="14" font-weight="600" fill="#bff4e8">Disponible · Open to work</text>
 <text x="56" y="146" font-size="50" font-weight="800" fill="#ffffff">Dody Dueñas Remache</text>
-<text x="56" y="192" font-size="27" font-weight="700" fill="url(#ac)">Analista de Datos · Data Scientist</text>
+<text x="56" y="192" font-size="27" font-weight="700" fill="url(#ac)">Data Scientist Jr. · Machine Learning</text>
 <text x="56" y="232" font-size="18" fill="#b3c1d8">Convierto datos en dashboards, modelos y decisiones.</text>
 <g font-size="14" font-weight="600">
 <rect x="56" y="260" width="78" height="32" rx="9" fill="#16213a" stroke="#30405b"/><text x="95" y="281" text-anchor="middle" fill="#edf2ff">Python</text>

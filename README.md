@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/banner.svg" alt="Dody Dueñas Remache — Analista de Datos y Data Scientist" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/dodysalim/dodysalim/main/assets/banner.svg" alt="Dody Dueñas Remache — Data Scientist Jr." width="100%"></p>
 
 <p align="center">
 <a href="https://dodysalim.github.io/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&pause=1000&color=75E6CE&center=true&vCenter=true&width=640&lines=Dashboards+en+Power+BI+%C2%B7+DAX;Modelos+de+Machine+Learning;Pipelines+ETL+con+Python+y+SQL;NLP+en+espa%C3%B1ol+y+portugu%C3%A9s" alt="Dashboards · Machine Learning · ETL · NLP"></a>
@@ -17,7 +17,7 @@
 
 ## 👋 Sobre mí
 
-Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Guayaquil, Ecuador**. Transformo datos en **indicadores, dashboards y modelos** que se pueden explicar a las áreas de negocio.
+Soy **Dody Dueñas Remache**, **data scientist junior** en **Guayaquil, Ecuador**. Transformo datos en **indicadores, dashboards y modelos** que se pueden explicar a las áreas de negocio.
 
 <table>
 <tr>
@@ -42,7 +42,7 @@ Soy **Dody Dueñas Remache**, analista de datos y data scientist junior en **Gua
 </tr>
 </table>
 
-> 💼 **Busco mi primer rol** como Data Analyst / BI Analyst / Data Scientist junior · presencial en Guayaquil o remoto LATAM.
+> 💼 **Busco mi primer rol** como Data Scientist junior (también Data Analyst / BI Analyst) · presencial en Guayaquil o remoto LATAM.
 
 ## ⭐ Casos destacados
 
@@ -139,7 +139,7 @@ Simulaciones laborales con equipos multidisciplinarios y presentación de result
 
 ## 🇺🇸 English
 
-**Junior Data Analyst / Data Scientist · Guayaquil, Ecuador · Open to remote (LATAM)**
+**Junior Data Scientist · Guayaquil, Ecuador · Open to remote (LATAM)**
 
 I turn data into **Power BI dashboards, ETL pipelines and explainable machine learning models** using **Python, SQL and Power BI**. My portfolio includes **14 projects**: 4 team simulations at No Country, 5 Henry capstones and personal projects, with **150+ automated tests** and **1M+ records analyzed**.
 
